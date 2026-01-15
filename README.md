@@ -65,7 +65,7 @@ success over a meaningful sample of matchups**.
 ---
 
 ## Repository Structure
-
+```text
 mlb-hitter-pitcher-reach-base/
 │
 ├── data/
@@ -75,7 +75,7 @@ mlb-hitter-pitcher-reach-base/
 ├── .gitignore
 ├── README.md
 ├── requirements.txt
-
+```
 ## Future Work
 - Incorporate count and handedness effects
 - Add temporal weighting for recent performance
